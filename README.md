@@ -45,8 +45,8 @@ asma
 ---
 
 ## ☪ Islamic Terminal Suite (Dracula Theme)
-
-A minimalist suite of Islamic terminal applications built with Python & [Textual](https://textualize.io), styled in the [Dracula](https://draculatheme.com) dark theme.
+> **⚡ RAW INTERFACE // postsonde·**<br>
+> A minimalist suite of Islamic terminal applications bundle built with Python & [Textual](https://textualize.io), styled in the [Dracula](https://draculatheme.com) dark theme.
 
 <p align="center">
   <img src="islamic-tui-suite.gif" alt="Islamic Terminal Suite Demo" width="85%" />
