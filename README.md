@@ -17,7 +17,7 @@
 ## 📦 Installation & Usage
 
 ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
-![Shell](https://img.shields.io/badge/Shell-50FA7B) [![PyPI](https://img.shields.io/pypi/v/salah-tui?color=1E40AF&logo=pypi&logoColor=FFD43B)](https://pypi.org/project/salah-tui/) Install via [pipx](https://pypa.io):
+![Shell](https://img.shields.io/badge/Shell-50FA7B) [![PyPI](https://img.shields.io/pypi/v/asma-tui?color=1E40AF&logo=pypi&logoColor=FFD43B)](https://pypi.org/project/asma-tui/) Install via [pipx](https://pypa.io):
 ```bash
 pipx install asma-tui
 ```
