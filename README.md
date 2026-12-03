@@ -1,6 +1,6 @@
 # ☪ Asma-ul-Husna TUI
-
-A sleek terminal user interface (TUI) for learning the **99 Names of Allah** featuring an interactive **🔥 Streak Quiz Mode** and flashcards, built with [Textual](https://textualize.io) and the **Dracula** theme.
+> **⚡ RAW INTERFACE // postsonde·**<br>
+> A sleek terminal user interface (TUI) for learning the **99 Names of Allah** featuring an interactive **🔥 Streak Quiz Mode** and flashcards, built with [Textual](https://textualize.io) and the **Dracula** theme.
 
 <p align="center">
   <img src="screenshot_asma.gif" alt="Asma Terminal Suite Demo" width="85%" />
